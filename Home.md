@@ -13,3 +13,6 @@ What this project will demonstrate.
     * The FW will parse messages from the `master` and send the message to the `slave`.
   * We'll set up Docklight `slave` port to look for that specific message from the `master` and send back a reply. 
 
+
+This is the Docklight `master`. It is set up to send a message `slave:are you there?`
+<img width="867" height="160" alt="Image" src="https://github.com/user-attachments/assets/d5828107-74aa-4e3f-9c22-de8ef2d05bcf" /> 

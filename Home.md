@@ -19,7 +19,7 @@ What this project will demonstrate.
 This is the Docklight `master`. It is set up to send a message `slave:are you there?`
 <img width="867" height="160" alt="Image" src="https://github.com/user-attachments/assets/d5828107-74aa-4e3f-9c22-de8ef2d05bcf" /> 
 
-This is the Docklight `slave`. When it receives a `are you there?`, it'll reply with a message `master:I'm the slave`
-<img width="871" height="138" alt="Image" src="https://github.com/user-attachments/assets/ab31d3a2-52d8-4784-9c56-b8d41006a3b9" />
+This is the Docklight `slave`. When it receives a `are you there?`, it'll send the message `master:I'm the slave`
+<img width="976" height="230" alt="Image" src="https://github.com/user-attachments/assets/6ede38fa-6c33-4251-b2e5-21d466f258c8" />
 
 As you can see when the `master` sends a message, the STM32 parses the VCP message and passes it to UART1 slave. The slave replied and you can see the STM32 passes the `slave` message back to the VCP. 

@@ -34,4 +34,6 @@ This is the Docklight `slave`.
 * The `master` replies what it received with an `OK`.
 <img width="976" height="230" alt="Image" src="https://github.com/user-attachments/assets/6ede38fa-6c33-4251-b2e5-21d466f258c8" />
 
+***
+
 As you can see in the `master` image, the `master` later receives the message `master:I'm the slave` from the `slave` 

@@ -11,7 +11,7 @@ What this project will demonstrate.
 * I'll be using Docklight for both `master` and `slave` ports.
   * The `master` will send a specific message over the VCP port.
     * The FW will parse messages from the `master` and send the message to the `slave`.
-  * We'll set up Docklight `slave` port to look for that specific message from the `master` and send back a reply. 
+  * We'll set up Docklight `slave` port using an USB-Serial Adapter to look for that specific message from the `master` and send back a reply. 
 
 
 ***

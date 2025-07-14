@@ -27,7 +27,8 @@ This is the Docklight `master`.
 <img width="867" height="160" alt="Image" src="https://github.com/user-attachments/assets/d5828107-74aa-4e3f-9c22-de8ef2d05bcf" /> 
 
 This is the Docklight `slave`. 
-* When it receives a `are you there?`, it'll reply with the message `master:I'm the slave`
+* Docklight will be set up for loopback.
+* Docklight is set up to auto reply with `master:I'm the slave` when it receives a specific `Recieve Sequence`. In this case, it is `are you there?`
 <img width="976" height="230" alt="Image" src="https://github.com/user-attachments/assets/6ede38fa-6c33-4251-b2e5-21d466f258c8" />
 
 As you can see, the `master` later receives the message from the `slave` 

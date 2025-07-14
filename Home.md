@@ -14,6 +14,10 @@ What this project will demonstrate.
   * We'll set up Docklight `slave` port using an USB-Serial Adapter to look for that specific message from the `master` and send back a reply. 
 
 
+### Block Diagram
+Here is the block diagram on how the Nucleo board is set up using the VCP and a USB-Serial adapter, both connected by USB cable to a PC. There are 2 instances of Docklight open with each one using the appropriate COM port for communication.<br>
+<img width="1067" height="633" alt="Image" src="https://github.com/user-attachments/assets/f660e349-2a49-43a3-bac0-16d3c1e05683" />
+
 ***
 
 This is the Docklight `master`. It is set up to send a message `slave:are you there?`

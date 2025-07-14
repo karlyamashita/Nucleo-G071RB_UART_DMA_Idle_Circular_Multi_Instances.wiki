@@ -20,7 +20,7 @@ Here is the block diagram on how the Nucleo board is set up using the VCP and a 
 
 ***
 
-This is the Docklight `master`. It is set up to send a message `slave:are you there?`
+This is the Docklight `master`. It is set up to send a message `slave:are you there?` If it receives a message that it is looking for in the parsing routine, it'll return the copy of the message it received, with an `OK`.
 <img width="867" height="160" alt="Image" src="https://github.com/user-attachments/assets/d5828107-74aa-4e3f-9c22-de8ef2d05bcf" /> 
 
 This is the Docklight `slave`. When it receives a `are you there?`, it'll send the message `master:I'm the slave`

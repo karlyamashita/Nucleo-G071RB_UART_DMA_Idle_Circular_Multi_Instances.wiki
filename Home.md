@@ -20,10 +20,14 @@ Here is the block diagram on how the Nucleo board is set up using the VCP and a 
 
 ***
 
-This is the Docklight `master`. It is set up to send a message `slave:are you there?` If it receives a message that it is looking for in the parsing routine, it'll return the copy of the message it received, with an `OK`.
+This is the Docklight `master`. 
+* It is set up to send a message `slave:are you there?` 
+* If the STM32 receives a message that it is looking for in the parsing routine, it'll return the copy of the message it received, with an `OK`.
+* At the same time it'll transmit the message through USART1 to Docklight `slave`.
 <img width="867" height="160" alt="Image" src="https://github.com/user-attachments/assets/d5828107-74aa-4e3f-9c22-de8ef2d05bcf" /> 
 
-This is the Docklight `slave`. When it receives a `are you there?`, it'll send the message `master:I'm the slave`
+This is the Docklight `slave`. 
+* When it receives a `are you there?`, it'll reply with the message `master:I'm the slave`
 <img width="976" height="230" alt="Image" src="https://github.com/user-attachments/assets/6ede38fa-6c33-4251-b2e5-21d466f258c8" />
 
-As you can see when the `master` sends a message, the STM32 parses the VCP message and passes it to UART1 slave. The slave replied and you can see the STM32 passes the `slave` message back to the VCP. 
+As you can see, the `master` later receives the message from the `slave` 

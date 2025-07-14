@@ -26,6 +26,8 @@ This is the Docklight `master`.
 * At the same time it'll transmit the message through USART1 to Docklight `slave`.
 <img width="867" height="160" alt="Image" src="https://github.com/user-attachments/assets/d5828107-74aa-4e3f-9c22-de8ef2d05bcf" /> 
 
+***
+
 This is the Docklight `slave`. 
 * Docklight will be set up for loopback.
 * Docklight is set up to auto reply with `master:I'm the slave` when it receives a specific `Recieve Sequence`. In this case, it is `are you there?`

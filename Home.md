@@ -72,4 +72,4 @@ Here is the block diagram on how the Nucleo board is set up using the VCP and a 
 
 ***
 
-As you can see in the `master` image, the `master` later receives the message `master:I'm the slave` from the `slave` 
+As you can see in the Docklight `master` image, the STM32 later receives the message `master:I'm the slave` on UART1 from the Docklight `slave` 

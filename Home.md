@@ -65,9 +65,9 @@ Here is the block diagram on how the Nucleo board is set up using the VCP and a 
 
 #### This is the Docklight `slave`. 
 * Docklight will be set up for loopback.
-* You can see that it received `are you there?` from the master. 
-* Docklight is set up to auto reply with `master:I'm the slave` when it receives a specific `Recieve Sequence`. In this case, it is `are you there?`
-* The `master` replies what it received with an `OK`.
+* You can see that it received `are you there?` from the STM32 on UART1. 
+* Docklight is set up to auto reply with `master:I'm the slave` when it receives a specific `Recieve Sequence`. In this case, it is `are you there?`. So `master:I'm the slave` is send from Docklight back to STM32 on UART1.
+* The STM32 replies what it received on UART1 with an `OK`.
 <img width="976" height="230" alt="Image" src="https://github.com/user-attachments/assets/6ede38fa-6c33-4251-b2e5-21d466f258c8" />
 
 ***

@@ -41,7 +41,7 @@ UART_DMA_Struct_t uart2_msg =
 ```
 
 
-What this project will demonstrate.
+#### What this project will demonstrate.
 * The VCP Port will be the `master` UART and UART1 will be the `slave`.
 * I'll be using Docklight for both `master` and `slave` ports.
   * The `master` will send a specific message over the VCP port.
@@ -55,15 +55,15 @@ Here is the block diagram on how the Nucleo board is set up using the VCP and a 
 
 ***
 
-This is the Docklight `master`. 
-* It is set up to send a message `slave:are you there?` 
+#### This is the Docklight `master`. 
+* It is set up to send a message `slave:are you there?` when you click the send button 
 * If the STM32 receives a message that it is looking for in the parsing routine, it'll return the copy of the message it received, with an `OK`.
 * At the same time it'll transmit the message through USART1 to Docklight `slave`.
 <img width="867" height="160" alt="Image" src="https://github.com/user-attachments/assets/d5828107-74aa-4e3f-9c22-de8ef2d05bcf" /> 
 
 ***
 
-This is the Docklight `slave`. 
+#### This is the Docklight `slave`. 
 * Docklight will be set up for loopback.
 * Docklight is set up to auto reply with `master:I'm the slave` when it receives a specific `Recieve Sequence`. In this case, it is `are you there?`
 * The `master` replies what it received with an `OK`.

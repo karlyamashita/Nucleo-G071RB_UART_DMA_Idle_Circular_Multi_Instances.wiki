@@ -5,6 +5,41 @@ This project is a spin off of my original [UART DMA with Idle In Circular Mode](
 The process of receiving data is the same for this project with just a few adjustments to the UART data structure to use pointers to buffers now. That way the buffers and queues can be defined with different sizes. 
 
 Because we are using data structure for the UART, you can have multiple UART instances which makes it easier to handle the data during the interrupts.
+* You can see in the code, there are 2 instances created, `uart1_msg` and `uart2_mg`. 
+* With the defines, you can change the size of the queue. If you are expecting a burst of messages, you can increase the size of the queue to help buffer all the messages without losing any. 
+```
+#define UART1_DMA_RX_QUEUE_SIZE 4 // queue size
+#define UART1_DMA_TX_QUEUE_SIZE 4
+UART_DMA_Data uart1_dmaDataRxQueue[UART1_DMA_RX_QUEUE_SIZE] = {0};
+UART_DMA_Data uart1_dmaDataTxQueue[UART1_DMA_TX_QUEUE_SIZE] = {0};
+
+UART_DMA_Struct_t uart1_msg =
+{
+	.huart = &huart1,
+	.rx.queueSize = UART1_DMA_RX_QUEUE_SIZE,
+	.rx.msgQueue = uart1_dmaDataRxQueue,
+	.tx.queueSize = UART1_DMA_TX_QUEUE_SIZE,
+	.tx.msgQueue = uart1_dmaDataTxQueue,
+	.dma.dmaPtr.SkipOverFlow = true
+};
+
+
+#define UART2_DMA_RX_QUEUE_SIZE 8 // queue size
+#define UART2_DMA_TX_QUEUE_SIZE 4
+UART_DMA_Data uart2_dmaDataRxQueue[UART2_DMA_RX_QUEUE_SIZE] = {0};
+UART_DMA_Data uart2_dmaDataTxQueue[UART2_DMA_TX_QUEUE_SIZE] = {0};
+
+UART_DMA_Struct_t uart2_msg =
+{
+	.huart = &huart2,
+	.rx.queueSize = UART2_DMA_RX_QUEUE_SIZE,
+	.rx.msgQueue = uart2_dmaDataRxQueue,
+	.tx.queueSize = UART2_DMA_TX_QUEUE_SIZE,
+	.tx.msgQueue = uart2_dmaDataTxQueue,
+	.dma.dmaPtr.SkipOverFlow = true
+};
+```
+
 
 What this project will demonstrate.
 * The VCP Port will be the `master` UART and UART1 will be the `slave`.
